@@ -4,7 +4,7 @@ Independent game studio from France, making games since 2021.
 
 ## Games
 
-**[No More Noise](https://no-more-noise.krinest.com)**, available on [Steam](https://no-more-noise.krinest.com/steam/github).
+**[No More Noise](https://no-more-noise.krinest.com)**, on [Steam](https://no-more-noise.krinest.com/steam/github).
 
 ## Links
 
